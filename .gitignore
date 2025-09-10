@@ -1,0 +1,9 @@
+tempfile.html
+*.png
+
+animals
+
+log[0/9]*
+
+log*
+tracked.html
